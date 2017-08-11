@@ -24,33 +24,77 @@
 ***
 
 ## Basic data
-### Get settings list:
+### Get settings list
     app_setting_get_list=1
         app_version=
 
 ***
 
 ## Managing own network
-### Get network for maintenance:
+### Get network for maintenance
     net_get_for_maintenance=1
         id_player=
+        app_version=
+        session_id=
+
+### Set own readme message
+    player_set_readme
+        id=
+        text=
         app_version=
         session_id=
 
 ***
 
 ## Attacking the network
-### Get network for attack:
+### Get network for attack
     net_get_for_attack=1
         id_target=
         id_attacker=
         app_version=
         session_id=
 
-### Leave network:
+### Leave network
     net_leave=1
         id_attacker=
         id_target=
+        app_version=
+        session_id=
+
+### Fight process update
+    fight_update_running=1
+        attackerID=
+        targetID=
+        goldMainLoot=
+        bcMainLoot=
+        nodeIDsList=
+        nodeLootValues=
+        attackSuccess=
+        usedProgramsList=
+        app_version=
+        session_id=
+
+### Fight finish (POST)
+    fight=1
+        attackerID=
+        targetID=
+        goldMainLoot=
+        bcMainLoot=
+        nodeIDsList=
+        nodeLootValues=
+        attackSuccess=
+        usedProgramsList=
+        summaryString=
+        replayVersion=
+        keepLock=
+        app_version=
+        session_id=
+
+### Set readme message after fight
+    player_set_readme_fight
+        id_attacker=
+        id_target=
+        text=
         app_version=
         session_id=
 
