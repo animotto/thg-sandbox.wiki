@@ -1,3 +1,4 @@
+## Authentication
 ### Create new player
     player_create=1
         app_version=
@@ -20,21 +21,25 @@
         password=
         app_version=
 
-### Check connectivity
-    check_connectivity=1
-        app_version=
-        session_id=
+***
 
+## Basic data
 ### Get settings list:
     app_setting_get_list=1
         app_version=
 
+***
+
+## Managing own network
 ### Get network for maintenance:
     net_get_for_maintenance=1
         id_player=
         app_version=
         session_id=
 
+***
+
+## Attacking the network
 ### Get network for attack:
     net_get_for_attack=1
         id_target=
@@ -46,5 +51,13 @@
     net_leave=1
         id_attacker=
         id_target=
+        app_version=
+        session_id=
+
+***
+
+## Miscellaneous
+### Check connectivity
+    check_connectivity=1
         app_version=
         session_id=
