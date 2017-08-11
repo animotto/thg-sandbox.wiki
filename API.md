@@ -23,13 +23,6 @@
 
 ***
 
-## Basic data
-### Get settings list
-    app_setting_get_list=1
-        app_version=
-
-***
-
 ## Managing own network
 ### Get network for maintenance
     net_get_for_maintenance=1
@@ -41,6 +34,35 @@
     player_set_readme
         id=
         text=
+        app_version=
+        session_id=
+
+***
+
+## Actions at world map
+### Get world
+    player_get_world=1
+        id=
+        id_country=
+        app_version=
+        session_id=
+
+### Get new targets
+    player_get_new_targets=1
+        id=
+        app_version=
+        session_id=
+
+### Get goals
+    goal_by_player
+        id_player=
+        app_version=
+        session_id=
+
+### Goal update
+    goal_update
+        id=
+        record=
         app_version=
         session_id=
 
@@ -97,6 +119,13 @@
         text=
         app_version=
         session_id=
+
+***
+
+## Basic data
+### Get settings list
+    app_setting_get_list=1
+        app_version=
 
 ***
 
